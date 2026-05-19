@@ -1,0 +1,16 @@
+# Logs y datos generados por pruebas locales
+Logs/
+Backups/
+Soporte/
+*.log
+diagnostico_*.txt
+repair_*.log
+*.zip
+
+# Windows
+Thumbs.db
+Desktop.ini
+
+# Editores
+.vscode/
+.idea/
